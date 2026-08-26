@@ -1,0 +1,16 @@
+# output data - not needed in repo
+notebook_output/
+kwalee_output/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
